@@ -1,1 +1,1 @@
-# Updated-School-Website
+# School-website

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Light High School</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <a href="tel:01300000000"><i class="fas fa-phone"></i> 01300-000000</a>
+      <a href="mailto:info@newlighths.edu.bd"><i class="fas fa-envelope"></i> info@newlighths.edu.bd</a>
+    </div>
+    <div class="topbar-right">
+      <span><i class="fas fa-map-marker-alt"></i> Joar Shahara, Dhaka</span>
+      <span><i class="fas fa-clock"></i> Sun–Thu: 8AM – 2PM</span>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btnBn" onclick="setLang('bn')">বাং</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <div class="nav-logo-icon">NL</div>
+        <div class="nav-logo-text">
+          <div class="school-name">New Light High School</div>
+          <div class="school-tag">Est. 1983 · Joar Shahara, Dhaka</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#admission">Admission</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#events">Events</a>
+        <a href="#results">Results</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="#portals" class="btn btn-outline">Portals</a>
+        <a href="#admission" class="btn btn-primary"><i class="fas fa-pen"></i> Apply Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a>
+  <a href="#admission">Admission</a><a href="#faculty">Faculty</a><a href="#facilities">Facilities</a>
+  <a href="#gallery">Gallery</a><a href="#events">Events</a><a href="#results">Results</a>
+  <a href="#contact">Contact</a><a href="#portals">Portals</a>
+</div>
+
+<!-- ===== HERO CAROUSEL ===== -->
+<section class="hero-carousel" id="home">
+  <div class="carousel-slides" id="carouselSlides">
+
+    <div class="slide active">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <div class="slide-badge"><i class="fas fa-star"></i> &nbsp;Admission Open 2025–26</div>
+          <h1 class="slide-headline">Where Every Child<br>Finds Their Light</h1>
+          <p class="slide-sub">Over 40 years of nurturing young minds with quality education, strong values, and a caring environment that prepares students for tomorrow's world.</p>
+          <div class="slide-actions">
+            <a href="#admission" class="btn btn-gold"><i class="fas fa-pen-nib"></i> Apply for Admission</a>
+            <a href="#about" class="btn" style="background:rgba(255,255,255,.15);color:#fff;backdrop-filter:blur(8px)"><i class="fas fa-play-circle"></i> Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <div class="slide-badge"><i class="fas fa-trophy"></i> &nbsp;Excellence in Education</div>
+          <h1 class="slide-headline">Smart Classrooms,<br>Brilliant Futures</h1>
+          <p class="slide-sub">Our digital-enabled classrooms blend modern technology with experienced teaching to create an inspiring learning experience every single day.</p>
+          <div class="slide-actions">
+            <a href="#academics" class="btn btn-gold"><i class="fas fa-book-open"></i> Explore Academics</a>
+            <a href="#facilities" class="btn" style="background:rgba(255,255,255,.15);color:#fff;backdrop-filter:blur(8px)"><i class="fas fa-building"></i> Our Facilities</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=1600&q=80')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-text">
+          <div class="slide-badge"><i class="fas fa-users"></i> &nbsp;700+ Happy Students</div>
+          <h1 class="slide-headline">A Safe Place<br>to Grow & Thrive</h1>
+          <p class="slide-sub">A warm, secure campus where children develop confidence, discipline, and a lifelong love of learning — guided by our dedicated teachers every step of the way.</p>
+          <div class="slide-actions">
+            <a href="#admission" class="btn btn-gold"><i class="fas fa-pen-nib"></i> Secure Your Seat</a>
+            <a href="#faculty" class="btn" style="background:rgba(255,255,255,.15);color:#fff;backdrop-filter:blur(8px)"><i class="fas fa-chalkboard-teacher"></i> Meet Our Faculty</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-btn carousel-prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+  <button class="carousel-btn carousel-next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+  <div class="carousel-dots" id="carouselDots">
+    <button class="dot active"></button>
+    <button class="dot"></button>
+    <button class="dot"></button>
+  </div>
+
+  <div class="trust-strip">
+    <div class="trust-inner">
+      <div class="trust-item"><i class="fas fa-calendar-alt"></i><div><strong>Est. 1983</strong><span>40+ Years of Trust</span></div></div>
+      <div class="trust-item"><i class="fas fa-users"></i><div><strong>700+</strong><span>Happy Students</span></div></div>
+      <div class="trust-item"><i class="fas fa-chalkboard-teacher"></i><div><strong>50+</strong><span>Expert Teachers</span></div></div>
+      <div class="trust-item"><i class="fas fa-award"></i><div><strong>95%</strong><span>Pass Rate</span></div></div>
+      <div class="trust-item"><i class="fas fa-map-marker-alt"></i><div><strong>Joar Shahara</strong><span>Dhaka, Bangladesh</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TICKER ===== -->
+<div class="ticker">
+  <div class="container" style="display:flex;align-items:center;overflow:hidden">
+    <div class="ticker-label">📢 Notice</div>
+    <div style="overflow:hidden;flex:1">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-item"><span class="ticker-dot"></span> Admission Open for Class 1–9 for Session 2025–26</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Annual Sports Day – June 15, 2025</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Half-Yearly Exam Schedule Published – See Notice Board</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Parent-Teacher Meeting – Every Last Saturday</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Science Fair Registration Open Until June 20</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> New Computer Lab Inaugurated – Fully Digital Learning</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="ticker-item"><span class="ticker-dot"></span> Admission Open for Class 1–9 for Session 2025–26</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Annual Sports Day – June 15, 2025</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Half-Yearly Exam Schedule Published – See Notice Board</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Parent-Teacher Meeting – Every Last Saturday</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Science Fair Registration Open Until June 20</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> New Computer Lab Inaugurated – Fully Digital Learning</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="why-section" id="why">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Why Parents Choose Us</span>
+      <h2 class="section-title" style="margin:0 auto">The New Light Advantage</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Compare us with any school in Dhaka — here's what makes us the right choice for your child's future.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-desktop"></i></div><h3>Smart Classrooms</h3><p>Interactive boards and digital tools make every lesson engaging and modern.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div><h3>Experienced Teachers</h3><p>Our educators average 15+ years of teaching experience with subject-matter expertise.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-users-cog"></i></div><h3>Low Student-Teacher Ratio</h3><p>Every student gets personal attention — small classes mean better results.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-laptop-code"></i></div><h3>Digital Learning</h3><p>Blended learning with e-resources, online homework, and digital assessments.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-mosque"></i></div><h3>Islamic & Moral Values</h3><p>Character-building rooted in Islamic values and ethical education alongside academics.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Safe & Secure Campus</h3><p>CCTV surveillance, trained security staff, and a fully gated safe environment.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-flask"></i></div><h3>Science Laboratories</h3><p>Fully-equipped Physics, Chemistry and Biology labs for hands-on science learning.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-robot"></i></div><h3>Robotics & Coding Club</h3><p>Future-ready STEM programs including robotics kits and basic programming for all grades.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-futbol"></i></div><h3>Sports Facilities</h3><p>Cricket, football, indoor games and annual sports events for holistic development.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-bus"></i></div><h3>Transport Service</h3><p>Safe, GPS-tracked school buses covering major areas of Dhaka city.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-book-reader"></i></div><h3>Rich Library</h3><p>Thousands of books, educational magazines, and a quiet study environment for all students.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-heartbeat"></i></div><h3>Health & Wellness</h3><p>On-campus first aid, regular health check-ups and a clean, hygienic canteen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <i class="fas fa-school"></i>
+            <p style="font-size:.9rem;color:var(--blue)">School Campus Photo<br><span style="font-size:.78rem;color:var(--gray-500)">Replace with actual image</span></p>
+          </div>
+        </div>
+        <div class="about-badge">
+          <strong>40+</strong>
+          <span>Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-label">About Our School</span>
+        <h2 class="section-title">Building Tomorrow's Leaders Since 1983</h2>
+        <p class="section-sub">New Light High School has been a cornerstone of quality primary and elementary education in Joar Shahara, Dhaka for over four decades. We believe every child deserves a bright start — and we deliver it every day.</p>
+        <div class="about-list">
+          <li><i class="fas fa-check-circle"></i> Established in 1983 — one of the most trusted schools in the area</li>
+          <li><i class="fas fa-check-circle"></i> Over 700 students currently enrolled across all grades</li>
+          <li><i class="fas fa-check-circle"></i> Recognized by the Bangladesh Education Board</li>
+          <li><i class="fas fa-check-circle"></i> Both Bangla and English medium instruction available</li>
+          <li><i class="fas fa-check-circle"></i> Co-curricular programs: arts, sports, debate, and tech clubs</li>
+        </div>
+        <div class="about-stat-row">
+          <div class="astat"><div class="num">700+</div><div class="lbl">Students</div></div>
+          <div class="astat"><div class="num">50+</div><div class="lbl">Teachers</div></div>
+          <div class="astat"><div class="num">40+</div><div class="lbl">Years</div></div>
+          <div class="astat"><div class="num">95%</div><div class="lbl">Pass Rate</div></div>
+        </div>
+        <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+          <a href="#admission" class="btn btn-primary"><i class="fas fa-pen"></i> Enroll Your Child</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACADEMICS ===== -->
+<section class="academics-section" id="academics">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Academics</span>
+      <h2 class="section-title">A Curriculum Built for Excellence</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center;color:rgba(255,255,255,.65)">From foundational literacy to advanced science — we prepare every student to excel in board exams and beyond.</p>
+    </div>
+    <div class="academics-grid">
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-seedling"></i></div>
+        <h3>Pre-Primary (KG)</h3>
+        <p>Play-based learning with a focus on language, numbers, and social skills. A joyful foundation for lifelong curiosity.</p>
+        <span class="tag">Age 4–6</span>
+      </div>
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-book"></i></div>
+        <h3>Primary (Class 1–5)</h3>
+        <p>Strong focus on Bangla, English, Mathematics, Science, and Islamic Studies aligned with the national curriculum.</p>
+        <span class="tag">Class 1–5</span>
+      </div>
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-atom"></i></div>
+        <h3>Junior Secondary (6–8)</h3>
+        <p>Expanding into General Science, Social Studies, and ICT. Students prepare for board-level examinations.</p>
+        <span class="tag">Class 6–8</span>
+      </div>
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Secondary (9–10)</h3>
+        <p>SSC preparation with Science, Business Studies & Humanities streams. Experienced teachers, model tests, and extra coaching.</p>
+        <span class="tag">SSC Board</span>
+      </div>
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-laptop"></i></div>
+        <h3>ICT & Technology</h3>
+        <p>Computer basics, MS Office, internet safety, and introductory coding for all classes from Grade 3 onwards.</p>
+        <span class="tag">All Grades</span>
+      </div>
+      <div class="acad-card reveal">
+        <div class="acad-icon"><i class="fas fa-quran"></i></div>
+        <h3>Islamic & Moral Education</h3>
+        <p>Daily Quran recitation, Islamic studies, and character-building programs integrated throughout the school week.</p>
+        <span class="tag">Core Subject</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMISSION ===== -->
+<section class="section" id="admission">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:48px">
+      <span class="section-label">Admissions 2025–26</span>
+      <h2 class="section-title">Simple Steps to Join Our Family</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Seats are limited. Secure your child's future today.</p>
+    </div>
+    <div class="admission-wrap">
+      <div class="reveal">
+        <h3 style="font-family:var(--font-display);font-size:1.3rem;color:var(--navy);margin-bottom:28px">Admission Process</h3>
+        <div class="admission-steps">
+          <div class="step"><div class="step-num">1</div><div class="step-content"><h4>Collect Application Form</h4><p>Visit the school office or download the form below. No fee for collecting the form.</p></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-content"><h4>Submit Documents</h4><p>Birth certificate, previous report card, 2 passport photos, and parent's NID copy.</p></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-content"><h4>Admission Test</h4><p>A short written assessment in Bangla, English & Math (Class 2 and above). Results same day.</p></div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-content"><h4>Pay Fees & Confirm Seat</h4><p>Confirm your child's seat by paying the admission fee at the school office.</p></div></div>
+        </div>
+        <div style="background:var(--gold-light);border:1.5px solid var(--gold);border-radius:var(--radius);padding:20px;margin-top:8px">
+          <h4 style="color:#92400e;font-weight:700;margin-bottom:6px"><i class="fas fa-info-circle"></i> Important Dates</h4>
+          <p style="font-size:.87rem;color:#78350f;line-height:1.7">Application Deadline: <strong>July 31, 2025</strong><br>Admission Tests: <strong>Every Saturday, 9AM–11AM</strong><br>Class Begins: <strong>August 15, 2025</strong></p>
+        </div>
+      </div>
+      <div class="admission-form-box reveal" id="admissionForm">
+        <h3>Enquiry Form</h3>
+        <p>Fill in your details and we'll contact you within 24 hours.</p>
+        <div class="form-row">
+          <div class="form-group"><label>Parent's Name</label><input type="text" placeholder="Your full name"></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="01XXXXXXXXX"></div>
+        </div>
+        <div class="form-group"><label>Student's Name</label><input type="text" placeholder="Child's full name"></div>
+        <div class="form-row">
+          <div class="form-group"><label>Applying for Class</label>
+            <select><option>Select Class</option><option>KG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option></select>
+          </div>
+          <div class="form-group"><label>Date of Birth</label><input type="date"></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+        <button class="btn btn-primary" onclick="submitEnquiry()" style="width:100%;justify-content:center;margin-top:8px;padding:16px"><i class="fas fa-paper-plane"></i> Submit Enquiry</button>
+        <p style="font-size:.75rem;color:var(--gray-500);text-align:center;margin-top:12px"><i class="fas fa-lock"></i> Your information is safe and will not be shared.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACULTY ===== -->
+<section class="faculty-section" id="faculty">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Our Faculty</span>
+      <h2 class="section-title">Meet Our Dedicated Teachers</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Experienced, qualified and passionate — our teachers are the heart of New Light High School.</p>
+    </div>
+    <div class="faculty-grid">
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user-tie"></i></div><div class="faculty-info"><h4>Md. Rafiqul Islam</h4><div class="role">Headmaster</div><div class="exp">25 Years Experience</div></div></div>
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user-graduate"></i></div><div class="faculty-info"><h4>Shamima Akter</h4><div class="role">Senior Teacher – Bangla</div><div class="exp">18 Years Experience</div></div></div>
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user"></i></div><div class="faculty-info"><h4>Abu Hasan</h4><div class="role">Mathematics Head</div><div class="exp">20 Years Experience</div></div></div>
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user-graduate"></i></div><div class="faculty-info"><h4>Nusrat Jahan</h4><div class="role">Science Teacher</div><div class="exp">12 Years Experience</div></div></div>
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user-tie"></i></div><div class="faculty-info"><h4>Kamal Hossain</h4><div class="role">English Teacher</div><div class="exp">15 Years Experience</div></div></div>
+      <div class="faculty-card reveal"><div class="faculty-avatar"><i class="fas fa-user"></i></div><div class="faculty-info"><h4>Roksana Begum</h4><div class="role">ICT & Computer</div><div class="exp">8 Years Experience</div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:36px" class="reveal">
+      <a href="#contact" class="btn btn-outline"><i class="fas fa-users"></i> View All Faculty</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section class="facilities-section" id="facilities">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">School Facilities</span>
+      <h2 class="section-title">Everything Your Child Needs to Thrive</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Modern facilities designed to support both academic excellence and personal growth.</p>
+    </div>
+    <div class="facilities-grid">
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-desktop"></i><span class="tag facility-tag">Digital</span></div><div class="facility-body"><h3>Smart Classrooms</h3><p>Interactive projectors, digital boards, and e-learning content in every classroom.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-flask"></i><span class="tag facility-tag">Science</span></div><div class="facility-body"><h3>Science Laboratory</h3><p>Well-equipped Physics, Chemistry and Biology labs for practical experiments from Class 6.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-laptop"></i><span class="tag facility-tag">Technology</span></div><div class="facility-body"><h3>Computer Lab</h3><p>30+ computers with high-speed internet access for ICT classes and self-study.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-book-open"></i><span class="tag facility-tag">Reading</span></div><div class="facility-body"><h3>Library</h3><p>A rich collection of textbooks, story books, encyclopedias and educational magazines.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-running"></i><span class="tag facility-tag">Sports</span></div><div class="facility-body"><h3>Sports Ground</h3><p>Cricket pitch, football field, and indoor games room. Annual sports day held every year.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-bus"></i><span class="tag facility-tag">Transport</span></div><div class="facility-body"><h3>School Transport</h3><p>GPS-tracked buses covering Joar Shahara, Uttara, Mirpur, and surrounding areas of Dhaka.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-utensils"></i><span class="tag facility-tag">Health</span></div><div class="facility-body"><h3>Hygienic Canteen</h3><p>Clean, affordable meals and snacks. No junk food policy. Nutritious options for all students.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-shield-alt"></i><span class="tag facility-tag">Safety</span></div><div class="facility-body"><h3>CCTV & Security</h3><p>24/7 CCTV coverage, gated campus, and trained security personnel for complete peace of mind.</p></div></div>
+      <div class="facility-card reveal"><div class="facility-img"><i class="fas fa-theater-masks"></i><span class="tag facility-tag">Co-curricular</span></div><div class="facility-body"><h3>Activity Room</h3><p>Dedicated space for arts, crafts, debate practice, drama and cultural activities.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-title" style="color:#fff">Life at New Light</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center;color:rgba(255,255,255,.65)">A glimpse into the vibrant, joyful school life we offer every day.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item" style="background:linear-gradient(135deg,#1e3a6e,#1a56bb);font-size:3rem">
+        <i class="fas fa-school" style="color:rgba(255,255,255,.2)"></i>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+      </div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#064e3b,#059669)"><i class="fas fa-running" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#7c2d12,#ea580c)"><i class="fas fa-flask" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#4c1d95,#7c3aed)"><i class="fas fa-laptop" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#1e40af,#3b82f6)"><i class="fas fa-book" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#065f46,#10b981)"><i class="fas fa-theater-masks" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#92400e,#f59e0b)"><i class="fas fa-trophy" style="color:rgba(255,255,255,.2)"></i><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+    </div>
+    <p style="text-align:center;margin-top:20px;font-size:.83rem;color:rgba(255,255,255,.4)">📷 Replace placeholder tiles with actual school photographs</p>
+  </div>
+</section>
+
+<!-- ===== EVENTS ===== -->
+<section class="events-section" id="events">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Events</span>
+      <h2 class="section-title">Upcoming Events & Activities</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Stay updated with what's happening at New Light High School.</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-header">
+          <div class="event-date-box"><div class="day">15</div><div class="month">Jun</div></div>
+          <div class="event-header-text"><h3>Annual Sports Day 2025</h3><span>Athletics & Team Events</span></div>
+        </div>
+        <div class="event-body">
+          <p>A full day of athletics, team sports, races and fun activities. All students participate. Parents warmly invited to cheer!</p>
+          <div class="event-meta">
+            <span><i class="fas fa-clock"></i> 8:00 AM – 4:00 PM</span>
+            <span><i class="fas fa-map-marker-alt"></i> School Ground</span>
+          </div>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-header">
+          <div class="event-date-box"><div class="day">20</div><div class="month">Jun</div></div>
+          <div class="event-header-text"><h3>Science Fair 2025</h3><span>Student Projects & Exhibits</span></div>
+        </div>
+        <div class="event-body">
+          <p>Students from Class 5–10 present their science projects. Judged by external experts. Winners receive merit certificates.</p>
+          <div class="event-meta">
+            <span><i class="fas fa-clock"></i> 9:00 AM – 2:00 PM</span>
+            <span><i class="fas fa-map-marker-alt"></i> Main Hall</span>
+          </div>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-header">
+          <div class="event-date-box"><div class="day">30</div><div class="month">Jun</div></div>
+          <div class="event-header-text"><h3>Parent-Teacher Meeting</h3><span>Half-Yearly Progress Review</span></div>
+        </div>
+        <div class="event-body">
+          <p>Half-yearly PT meeting for all classes. Parents collect progress reports and discuss their child's performance with subject teachers.</p>
+          <div class="event-meta">
+            <span><i class="fas fa-clock"></i> 9:30 AM – 1:00 PM</span>
+            <span><i class="fas fa-map-marker-alt"></i> Classrooms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESULTS ===== -->
+<section class="results-section" id="results">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">Academic Results</span>
+      <h2 class="section-title">Our Students Achieve Excellence</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Consistent board exam results that speak for themselves — year after year.</p>
+    </div>
+    <div class="results-highlights reveal">
+      <div class="result-card"><div class="big-num">95%</div><div class="result-label">Overall Pass Rate</div><div class="result-year">SSC 2024</div></div>
+      <div class="result-card"><div class="big-num">42</div><div class="result-label">A+ Students</div><div class="result-year">SSC 2024</div></div>
+      <div class="result-card"><div class="big-num">100%</div><div class="result-label">Pass in Math</div><div class="result-year">Class 5 Board</div></div>
+      <div class="result-card"><div class="big-num">98%</div><div class="result-label">Pass in English</div><div class="result-year">Class 8 Board</div></div>
+      <div class="result-card"><div class="big-num">700+</div><div class="result-label">Students Enrolled</div><div class="result-year">Session 2024–25</div></div>
+    </div>
+    <div class="reveal" style="background:linear-gradient(135deg,var(--blue),var(--navy));border-radius:var(--radius-lg);padding:36px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;margin-top:12px">
+      <div>
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;color:#fff;margin-bottom:6px">Want to see our full result history?</h3>
+        <p style="color:rgba(255,255,255,.7);font-size:.9rem">Download our year-wise result summary and board rank list.</p>
+      </div>
+      <a href="#contact" class="btn btn-gold"><i class="fas fa-download"></i> Download Results</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTALS ===== -->
+<section class="portals-section" id="portals">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label" style="background:rgba(255,255,255,.1);color:#93c5fd">Online Portals</span>
+      <h2 class="section-title" style="color:#fff">Stay Connected, Anytime</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center;color:rgba(255,255,255,.65)">Access your child's progress, attendance, homework and notices — all in one place.</p>
+    </div>
+    <div class="portals-grid reveal">
+      <div class="portal-card">
+        <div class="portal-icon"><i class="fas fa-user-shield"></i></div>
+        <h3>Parent Portal</h3>
+        <p>Stay informed about your child's academic journey. Access everything from your phone or computer, anytime.</p>
+        <ul class="portal-features">
+          <li><i class="fas fa-check"></i> Real-time attendance tracking</li>
+          <li><i class="fas fa-check"></i> Exam results & grade cards</li>
+          <li><i class="fas fa-check"></i> Fee payment history</li>
+          <li><i class="fas fa-check"></i> School notices & circulars</li>
+          <li><i class="fas fa-check"></i> Teacher communication</li>
+        </ul>
+        <button class="btn btn-gold" onclick="showToast('Parent Portal coming soon! Contact school for login credentials.')"><i class="fas fa-sign-in-alt"></i> Parent Login</button>
+      </div>
+      <div class="portal-card">
+        <div class="portal-icon"><i class="fas fa-user-graduate"></i></div>
+        <h3>Student Portal</h3>
+        <p>Students can access their homework, class notes, exam schedule and results — from anywhere, on any device.</p>
+        <ul class="portal-features">
+          <li><i class="fas fa-check"></i> Homework & assignments</li>
+          <li><i class="fas fa-check"></i> Class notes & resources</li>
+          <li><i class="fas fa-check"></i> Exam timetable</li>
+          <li><i class="fas fa-check"></i> Online quiz & practice tests</li>
+          <li><i class="fas fa-check"></i> Library e-books access</li>
+        </ul>
+        <button class="btn btn-gold" onclick="showToast('Student Portal coming soon! Ask your class teacher for login details.')"><i class="fas fa-sign-in-alt"></i> Student Login</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:56px">
+      <span class="section-label">Contact Us</span>
+      <h2 class="section-title">We'd Love to Hear From You</h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Visit us, call us, or fill in the form — we'll get back to you within one business day.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="reveal">
+        <div class="contact-info">
+          <div class="cinfo-item"><div class="cinfo-icon"><i class="fas fa-map-marker-alt"></i></div><div class="cinfo-text"><h4>School Address</h4><p>New Light High School<br>Joar Shahara, Dhaka<br>Bangladesh</p></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon"><i class="fas fa-phone"></i></div><div class="cinfo-text"><h4>Phone</h4><a href="tel:01300000000">01300-000000</a><br><a href="tel:01300000000">01300-000000 (Office)</a></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon"><i class="fas fa-envelope"></i></div><div class="cinfo-text"><h4>Email</h4><a href="mailto:info@newlighths.edu.bd">info@newlighths.edu.bd</a></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon"><i class="fas fa-clock"></i></div><div class="cinfo-text"><h4>Office Hours</h4><p>Sunday – Thursday: 8:00 AM – 3:00 PM<br>Friday – Saturday: Closed</p></div></div>
+        </div>
+        <div class="map-embed"><i class="fas fa-map-marked-alt"></i> Joar Shahara, Dhaka — Embed Google Map here</div>
+      </div>
+      <div class="contact-form-box reveal" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+          <div class="form-group"><label>Phone</label><input type="tel" placeholder="01XXXXXXXXX"></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+        <div class="form-group"><label>Subject</label>
+          <select><option>Select Subject</option><option>Admission Enquiry</option><option>Fee Information</option><option>Academic Query</option><option>Transport Info</option><option>Other</option></select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Your message here..."></textarea></div>
+        <button class="btn btn-primary" onclick="submitContact()" style="width:100%;justify-content:center;padding:16px"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="width:44px;height:44px;background:linear-gradient(135deg,var(--blue),var(--navy));border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-weight:800;font-size:1.2rem">NL</div>
+        <div class="school-name">New Light High School</div>
+        <p>Nurturing bright futures in Joar Shahara, Dhaka since 1983. Quality education, strong values, caring community.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About School</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admission">Admissions</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>School</h4>
+        <ul>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#portals">Portals</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:01300000000"><i class="fas fa-phone" style="margin-right:6px;color:var(--sky)"></i> 01300-000000</a></li>
+          <li><a href="mailto:info@newlighths.edu.bd"><i class="fas fa-envelope" style="margin-right:6px;color:var(--sky)"></i> Email Us</a></li>
+          <li><a href="#"><i class="fas fa-map-marker-alt" style="margin-right:6px;color:var(--sky)"></i> Joar Shahara, Dhaka</a></li>
+        </ul>
+        <div style="margin-top:20px;background:rgba(255,255,255,.06);border-radius:10px;padding:16px">
+          <p style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:8px;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Office Hours</p>
+          <p style="font-size:.83rem;color:rgba(255,255,255,.6)">Sun – Thu<br>8:00 AM – 3:00 PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 New Light High School, Joar Shahara, Dhaka. All rights reserved.</p>
+      <button class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+    </div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg"></span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
